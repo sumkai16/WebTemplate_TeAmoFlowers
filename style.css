@@ -1,0 +1,62 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body{font-family: 'Poppins', sans-serif;}
+.navbar{width:100%; height:120px;padding:30px;  display:flex; align-items:center; justify-content:space-around; background-color:#fff;  position:fixed; z-index: 1;}
+.logo img{float: right; width: 165px; height: 75px; cursor: pointer;}
+.navigator{display: flex; align-items: center; justify-content: space-between; }
+.navigator ul{display: flex; list-style: none; align-items: center; justify-content: center;}
+.navigator ul li{margin: 0 15px; cursor: pointer; color: #602740;font-family: 'Montserrat', sans-serif;}
+.navigator ul li:hover{color: #363636; text-decoration: underline ;}
+.right-icons{display: flex; align-items: center; }
+.right-icons span{margin-left: 5px; cursor: pointer;}
+
+.hero-section{width: 100%; height: 100vh; background-image: url('https://teamoflowers.com/wp-content/uploads/2022/08/banner2.jpg'); background-size: cover; background-position: center; display: flex; justify-content: center;  padding: 150px 0;}
+.hero-container{width:600px; height:500px; transform: translate(-50%, -10%); text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;}
+.hero-container h1{font-family: 'Libre Caslon Text', serif; font-size: 51px; color:#602740;}
+.hero-container p{font-family: 'Montserrat', sans-serif; font-size: 14px; color: #602740; text-align: center; margin: 10px 0 20px; padding:10px;}
+.hero-container button{padding: 10px 30px; font-size: 14px; background-color: transparent; color: #602740; border: 1px solid #602740; cursor: pointer; font-family: 'Poppins', sans-serif;}
+
+.recommended{padding:50px 0; text-align: center;}
+.recommended h2{font-family: 'Montserrat', sans-serif; font-size: 24px; color: #602740; margin-bottom: 20px; font-weight: lighter;}
+.flower-container{display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 20px;}
+.flower-item:hover{transform: scale(1.05); transition: transform 0.3s ease;}
+.flower-item h4{font-family: 'Baskervville', serif; font-size: 18px; color: #602740; margin: 10px 0 5px;}
+.flower-item p{font-family: 'Montserrat', sans-serif; font-size: 14px; color: #602740; margin: 5px 0; font-weight: bold;}
+
+
+.memories{display: flex; margin-bottom: 50px; display: flex; justify-content: center;}
+.memories img{width: 965px; height: auto; display: flex; justify-content: flex-end;}
+.memories-info{display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; text-align: left; margin-top: 50px;}
+.memories-info h5{font-family: 'Montserrat', sans-serif; font-size: 20px; color: #262626; margin-bottom: 20px; font-weight: lighter;}
+.memories-info h1{font-family:  'Libre Caslon Text', serif; font-size: 50px; color: #5B2243; margin-bottom: 20px; font-weight: bolder;}
+.memories-info button{padding: 10px 30px; font-size: 14px; background-color: transparent; color: #363636; border: 1px solid #363636; cursor: pointer; font-family: 'Poppins', sans-serif; margin-top: 20px;}
+
+.romance{display: flex; justify-content: center;}
+.romance img{width: 965px; height: auto;}
+.romance-info{display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; text-align: left; margin-top: 50px;}
+.romance-info h5{margin-left:50px; font-family: 'Montserrat', sans-serif; font-size: 20px; color: #262626; margin-bottom: 20px; font-weight: lighter;}
+.romance-info h1{margin-left:50px; font-family:  'Libre Caslon Text', serif; font-size: 50px; color: #5B2243; margin-bottom: 20px; font-weight: bolder;}
+.romance-info button{margin-left:50px; padding: 10px 30px; font-size: 14px; background-color: transparent; color: #363636; border: 1px solid #363636; cursor: pointer; font-family: 'Poppins', sans-serif; margin-top: 20px;}
+
+.follow-us{width: 100%; height: 200px; display: flex; align-items: center; justify-content: center; text-align: center;}
+.follow-us h2{font-family: 'Montserrat', sans-serif; font-size: 22px; color: #5b2243; margin-bottom: 20px; font-weight: lighter;}
+.send-message{width:100%; height: auto; display: flex; align-items: center; justify-content: center; text-align: right;}
+.send-message-info{display: flex; flex-direction: column; align-items:flex-end; justify-content: center; margin-top: 20px; }
+.send-message h5{margin-right:10px; font-family: 'Montserrat', sans-serif; font-size: 20px; color: #464646; margin-bottom: 10px; font-weight: 600;}
+.send-message button{padding: 20px 30px; font-size: 13px; background-color: transparent; color: #363636; border: 1px solid #363636; cursor: pointer; font-family: 'Poppins', sans-serif; margin-top: 20px;}
+
+.map{width: 100%; height: 400px; margin-top:50px; background-image: url('https://teamoflowers.com/wp-content/uploads/2022/08/MAP.png'); background-size: cover; background-position: center;}
+
+
+.contact-info{background-color: #602740;}
+.contact-details{margin-right:20px; width: 100%; height: auto;  display: flex; align-items: center; justify-content: space-evenly; padding: 80px;}
+.contact-images{width: 300px; height: auto; padding:30px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;}
+.contact-images ul{list-style: none; display: flex; flex-direction: row; align-items: flex-start; justify-content: center;}
+.contact-images ul li img{width: 40px; height: 40px; margin-right: 10px; cursor: pointer; color: #fff; font-size: 20px;}
+.payments{width: 210px; height: 37px; margin-top: 50px;}
+.logo1{margin-bottom: 20px;}
+
+
+.faq ul{list-style: none; padding: 0;}
+.faq ul li{font-size:16px; margin-bottom: 20px; color: #fFFFE0; font-family: 'Montserrat', sans-serif; cursor: pointer;}
+.faq ul li:hover{color: #fff;}
